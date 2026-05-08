@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D CUBIC | Industrial 3D Printing</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom Tailwind Config for Premium Typography -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        industrial: {
+                            900: '#0a0a0a',
+                            800: '#171717',
+                            accent: '#f97316' // Subtle orange for hot-end/industrial vibe
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { background-color: #0a0a0a; color: #ffffff; }
+    </style>
+</head>
+<body class="antialiased selection:bg-industrial-accent selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-industrial-900/80 backdrop-blur-md border-b border-white/10" data-aos="fade-down" data-aos-duration="1000">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter">
+                3D<span class="text-industrial-accent">CUBIC</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+                <a href="#products" class="hover:text-white transition-colors duration-300">The Cub Series</a>
+                <a href="#advantages" class="hover:text-white transition-colors duration-300">Advantages</a>
+                <a href="#installations" class="hover:text-white transition-colors duration-300">Installations</a>
+                <a href="#about" class="hover:text-white transition-colors duration-300">About Us</a>
+            </div>
+            <a href="#contact" class="hidden md:block px-6 py-2 bg-white text-black text-sm font-bold rounded-full hover:bg-gray-200 transition-all duration-300">
+                Contact Sales
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Placeholder for background video/image of the Cub 15.15 -->
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-industrial-900 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1631541909061-71e34ddce158?q=80&w=2000&auto=format&fit=crop" alt="Industrial 3D Printer Background" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay">
+
+        <div class="relative z-20 max-w-5xl mx-auto px-6 text-center mt-16">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight mb-6" data-aos="fade-up" data-aos-duration="1200">
+                Industrial 3D Printing, <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Redefined.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 font-light" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                India’s premier manufacturer of industrial-grade FDM/FFM 3D printers. From ultra-precise desktop units to colossal 1.5 cubic meter build volumes.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="400">
+                <a href="#products" class="px-8 py-4 bg-industrial-accent text-white font-semibold rounded-full hover:bg-orange-600 transition-all duration-300 w-full sm:w-auto">
+                    Explore the Cub Series
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-transparent border border-white/20 text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300 w-full sm:w-auto">
+                    View Specifications
+                </a>
+            </div>
+        </div>
+    </section>
+<!-- Products Section: The Cub Series -->
+    <section id="products" class="py-24 bg-industrial-900 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-4" data-aos="fade-up">
+                    Engineering Excellence <br/> <span class="text-industrial-accent">at Every Scale</span>
+                </h2>
+                <p class="text-gray-400 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Discover our comprehensive lineup of industrial 3D printers. Built for absolute reliability, precision, and continuous 24/7 operation.
+                </p>
+            </div>
+
+            <!-- Category 1: The Compact Precision Series -->
+            <div class="mb-16">
+                <h3 class="text-xl font-semibold text-white/80 border-b border-white/10 pb-3 mb-8 uppercase tracking-widest" data-aos="fade-right">
+                    The Compact Precision Series
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Product Card: Cub 2.25 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+                        <div class="h-48 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <!-- Replace with actual printer image transparent PNG -->
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 2.25 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-1">Cub 2.25</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">250 x 250 x 250 mm</p>
+                            <a href="#" class="text-industrial-accent text-sm font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Product Card: Cub 2.4 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="h-48 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 2.4 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-1">Cub 2.4</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">250 x 250 x 400 mm</p>
+                            <a href="#" class="text-industrial-accent text-sm font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Product Card: Cub 3.5 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="h-48 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 3.5 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-1">Cub 3.5</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">350 x 350 x 350 mm</p>
+                            <a href="#" class="text-industrial-accent text-sm font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Product Card: Cub 4.5 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                        <div class="h-48 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 4.5 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-1">Cub 4.5</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">400 x 400 x 500 mm</p>
+                            <a href="#" class="text-industrial-accent text-sm font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 2: The Large-Format Enterprise Series (Highlighted) -->
+            <div>
+                <h3 class="text-xl font-semibold text-white/80 border-b border-white/10 pb-3 mb-8 uppercase tracking-widest" data-aos="fade-right">
+                    Large-Format Enterprise Series
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <!-- Product Card: Cub 10.5 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+                        <div class="h-56 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 10.5 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-bold mb-1">Cub 10.5</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">1000 x 1000 x 500 mm</p>
+                            <a href="#" class="text-industrial-accent font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Product Card: Cub 10.10 -->
+                    <div class="group bg-industrial-800 border border-white/5 rounded-2xl overflow-hidden hover:border-industrial-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="h-56 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-gray-600 font-mono text-sm">[ Image: Cub 10.10 ]</div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-bold mb-1">Cub 10.10</h4>
+                            <p class="text-sm text-gray-400 mb-4 font-mono">1000 x 1000 x 1000 mm</p>
+                            <a href="#" class="text-industrial-accent font-semibold group-hover:text-white transition-colors flex items-center gap-2">
+                                View Specs <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Flagship Product Card: Cub 15.15 -->
+                    <div class="group bg-gradient-to-br from-industrial-800 to-black border border-industrial-accent/30 rounded-2xl overflow-hidden hover:border-industrial-accent transition-all duration-300 relative shadow-[0_0_30px_rgba(249,115,22,0.1)]" data-aos="fade-up" data-aos-delay="200">
+                        <div class="absolute top-4 right-4 bg-industrial-accent text-white text-xs font-bold px-3 py-1 rounded-full z-10">
+                            FLAGSHIP
+                        </div>
+                        <div class="h-56 bg-black/50 relative overflow-hidden flex items-center justify-center">
+                            <div class="text-industrial-accent/50 font-mono text-sm">[ Image: Cub 15.15 Giant ]</div>
+                        </div>
+                        <div class="p-6 relative z-10">
+                            <h4 class="text-2xl font-bold mb-1 text-white">Cub 15.15</h4>
+                            <p class="text-sm text-gray-300 mb-4 font-mono">1500 x 1500 x 1500 mm</p>
+                            <a href="#" class="text-industrial-accent font-semibold hover:text-white transition-colors flex items-center gap-2">
+                                Request Enterprise Quote <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+<!-- Advantages Section -->
+    <section id="advantages" class="py-24 bg-black relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-4" data-aos="fade-up">
+                    Why Industry Leaders <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 to-white">Partner With Us</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Advantage 1: Performance -->
+                <div class="p-8 bg-industrial-900 rounded-3xl border border-white/5 hover:bg-industrial-800 transition-colors duration-300" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-14 h-14 bg-industrial-accent/10 rounded-2xl flex items-center justify-center mb-6 text-industrial-accent">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Uncompromising Performance</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Engineered for industrial tolerances, heavy continuous workloads, and exceptional layer-by-layer print quality.
+                    </p>
+                </div>
+
+                <!-- Advantage 2: Inspection -->
+                <div class="p-8 bg-industrial-900 rounded-3xl border border-white/5 hover:bg-industrial-800 transition-colors duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-industrial-accent/10 rounded-2xl flex items-center justify-center mb-6 text-industrial-accent">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Rigorous Inspection</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Every single machine undergoes strict, multi-point quality control testing before leaving our manufacturing facility.
+                    </p>
+                </div>
+
+                <!-- Advantage 3: Support -->
+                <div class="p-8 bg-industrial-900 rounded-3xl border border-white/5 hover:bg-industrial-800 transition-colors duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-industrial-accent/10 rounded-2xl flex items-center justify-center mb-6 text-industrial-accent">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">24/7 Technical Support</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Unmatched technical assistance from our engineering team to ensure your production pipeline never stops.
+                    </p>
+                </div>
+
+                <!-- Advantage 4: Filament -->
+                <div class="p-8 bg-industrial-900 rounded-3xl border border-white/5 hover:bg-industrial-800 transition-colors duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-industrial-accent/10 rounded-2xl flex items-center justify-center mb-6 text-industrial-accent">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Complimentary Start</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Hit the ground running. We include 1 KG of our premium industrial filament absolutely free with every printer purchase.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Installations Section -->
+    <section id="installations" class="py-24 bg-industrial-900 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-white/10 pb-8">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-4">On The Ground</h2>
+                    <p class="text-gray-400 max-w-xl">See how enterprise clients are utilizing 3D CUBIC hardware to revolutionize their manufacturing pipelines.</p>
+                </div>
+                <a href="#" class="mt-6 md:mt-0 text-industrial-accent font-semibold hover:text-white transition-colors flex items-center gap-2" data-aos="fade-left">
+                    View All Installations <span>→</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Installation Card 1 -->
+                <a href="#" class="group block relative overflow-hidden rounded-2xl bg-black border border-white/5 hover:border-industrial-accent/30 transition-all" data-aos="fade-up" data-aos-delay="0">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-mono text-gray-300">Aug 21, 2024</span>
+                            <span class="w-2 h-2 rounded-full bg-industrial-accent"></span>
+                            <span class="text-xs font-bold tracking-widest text-industrial-accent uppercase">Enterprise</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-industrial-accent transition-colors">CUB 15.15 Industrial Installation</h3>
+                        <p class="text-gray-400 text-sm">Deploying India's largest industrial 3D printing capabilities for a leading heavy-machinery manufacturer.</p>
+                    </div>
+                </a>
+
+                <!-- Installation Card 2 -->
+                <a href="#" class="group block relative overflow-hidden rounded-2xl bg-black border border-white/5 hover:border-industrial-accent/30 transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-mono text-gray-300">Aug 21, 2024</span>
+                            <span class="w-2 h-2 rounded-full bg-gray-500"></span>
+                            <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Manufacturing</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-industrial-accent transition-colors">CUB 10.5 Industrial Installation</h3>
+                        <p class="text-gray-400 text-sm">Enhancing large-scale manufacturing pipelines with continuous production capabilities.</p>
+                    </div>
+                </a>
+
+                <!-- Installation Card 3 -->
+                <a href="#" class="group block relative overflow-hidden rounded-2xl bg-black border border-white/5 hover:border-industrial-accent/30 transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-mono text-gray-300">Aug 21, 2024</span>
+                            <span class="w-2 h-2 rounded-full bg-gray-500"></span>
+                            <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Mid-Size Enterprise</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-industrial-accent transition-colors">CUB 5.5 Industrial Installation</h3>
+                        <p class="text-gray-400 text-sm">Empowering mid-sized enterprise production with high-tolerance rapid prototyping.</p>
+                    </div>
+                </a>
+
+                <!-- Installation Card 4 -->
+                <a href="#" class="group block relative overflow-hidden rounded-2xl bg-black border border-white/5 hover:border-industrial-accent/30 transition-all" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-mono text-gray-300">Aug 21, 2024</span>
+                            <span class="w-2 h-2 rounded-full bg-gray-500"></span>
+                            <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Commercial</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-industrial-accent transition-colors">CUB 3.5 Industrial Installation</h3>
+                        <p class="text-gray-400 text-sm">Precision engineering deployed for specialized commercial and architectural applications.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+<!-- About Us Section -->
+    <section id="about" class="py-24 bg-black relative border-t border-white/5 overflow-hidden">
+        <!-- Subtle background glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-industrial-accent/5 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2" data-aos="fade-right">
+                <h2 class="text-xs font-bold tracking-widest text-industrial-accent uppercase mb-4">About 3D CUBIC</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">Empowering Innovation <br/>Across Industries.</h3>
+                <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                    At 3D CUBIC, we are proud to be India's largest manufacturer of high-performance FDM 3D printers. We engineer uncompromising solutions that range from compact desktop units to massive industrial workhorses.
+                </p>
+                <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                    Compatible with the widest selection of industry-grade filaments, our printers meet the rigorous demands of Mechanical Engineering, Automotive & EV, Architecture, Defense, and beyond.
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="flex -space-x-4">
+                        <!-- Placeholder for partner/government logos -->
+                        <div class="w-12 h-12 rounded-full bg-industrial-800 border-2 border-black flex items-center justify-center text-xs font-bold">GOV</div>
+                        <div class="w-12 h-12 rounded-full bg-industrial-800 border-2 border-black flex items-center justify-center text-xs font-bold">DEF</div>
+                        <div class="w-12 h-12 rounded-full bg-industrial-800 border-2 border-black flex items-center justify-center text-xs font-bold">AUTO</div>
+                    </div>
+                    <p class="text-sm font-semibold text-white">Trusted by 17+ Government Departments</p>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2" data-aos="fade-left">
+                <!-- Abstract visual representation of precision engineering -->
+                <div class="w-full h-[500px] bg-industrial-900 border border-white/10 rounded-3xl relative overflow-hidden flex items-center justify-center">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+                    <div class="text-gray-600 font-mono text-sm tracking-widest">[ Insert High-End Facility / Machine Photo ]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-industrial-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-16" data-aos="fade-up">Trusted by the Best</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Review 1 -->
+                <div class="bg-black p-10 rounded-3xl border border-white/5 text-left relative" data-aos="fade-up" data-aos-delay="0">
+                    <span class="text-industrial-accent text-6xl absolute top-6 right-8 opacity-20 font-serif">"</span>
+                    <p class="text-gray-300 text-lg italic mb-8 relative z-10">
+                        "Amazing, trustable seller with a very unique product boasting a great work of art. Newly designed and featuring the latest models. Truly worth the investment."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-industrial-800 rounded-full flex items-center justify-center font-bold text-white">AM</div>
+                        <div>
+                            <h4 class="font-bold text-white">Agarwal Mukesh</h4>
+                            <p class="text-sm text-gray-500">Delhi, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-black p-10 rounded-3xl border border-white/5 text-left relative" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-industrial-accent text-6xl absolute top-6 right-8 opacity-20 font-serif">"</span>
+                    <p class="text-gray-300 text-lg italic mb-8 relative z-10">
+                        "Attractive varieties of capabilities are available. One of the most responsive and professional sellers I have ever met."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-industrial-800 rounded-full flex items-center justify-center font-bold text-white">AD</div>
+                        <div>
+                            <h4 class="font-bold text-white">Ashray Davra</h4>
+                            <p class="text-sm text-gray-500">Mumbai, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Section -->
+    <footer id="contact" class="bg-black border-t border-white/10 pt-24 pb-12 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-16">
+                
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Let's Build Your <br/> <span class="text-industrial-accent">Next Big Idea.</span></h2>
+                    <p class="text-gray-400 mb-10 max-w-md">Reach out to our engineering team today to find the perfect 3D printing solution for your industry.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-industrial-900 rounded-full flex items-center justify-center text-industrial-accent shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold mb-1">Headquarters</h4>
+                                <p class="text-gray-400 text-sm leading-relaxed">39, Babrik Industrial Estate, Opp. BOB,<br/>Maruti Furniture Street, Old Katargam GIDC,<br/>Surat, Gujarat 395004, India.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-industrial-900 rounded-full flex items-center justify-center text-industrial-accent shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold mb-1">Direct Contact</h4>
+                                <p class="text-gray-400 text-sm">+91 9537002444 <br/> +91 8866574992</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-industrial-900 rounded-full flex items-center justify-center text-industrial-accent shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold mb-1">Email Support</h4>
+                                <p class="text-gray-400 text-sm">info@3dcubic.in <br/> 3dcubic1@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-industrial-900 p-8 rounded-3xl border border-white/5" data-aos="fade-left">
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">First Name</label>
+                                <input type="text" class="w-full bg-black border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-industrial-accent transition-colors" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Last Name</label>
+                                <input type="text" class="w-full bg-black border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-industrial-accent transition-colors" placeholder="Doe">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-black border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-industrial-accent transition-colors" placeholder="john@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Message / Requirement</label>
+                            <textarea rows="4" class="w-full bg-black border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-industrial-accent transition-colors" placeholder="Tell us about your production needs..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-black font-bold text-sm py-4 rounded-xl hover:bg-gray-200 transition-colors mt-2">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="text-2xl font-extrabold tracking-tighter text-white">
+                    3D<span class="text-industrial-accent">CUBIC</span>
+                </div>
+                <p class="text-gray-500 text-sm">© 2026 3D CUBIC. Largest FDM 3D Printer Manufacturer in India. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true, // whether animation should happen only once - while scrolling down
+            offset: 100,
+        });
+    </script>
+</body>
+</html>
